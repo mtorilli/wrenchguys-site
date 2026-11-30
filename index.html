@@ -685,6 +685,10 @@
     flex-wrap: wrap;
     gap: 8px;
   }
+  .footer-privacy { color: #A8BBCF; text-decoration: underline; }
+  .footer-privacy:hover { color: #fff; }
+  .sms-consent { margin-top: 16px; font-size: 0.8rem; line-height: 1.6; color: var(--dark-gray); }
+  .sms-consent a { color: var(--red); font-weight: 600; }
   .footer-lic { display: flex; align-items: center; gap: 6px; }
   .footer-lic span { color: var(--red-light); }
 
@@ -1181,6 +1185,7 @@
         loading="lazy">
       </iframe>
     </div>
+    <p class="sms-consent">By submitting our contact form and signing up for texts, you consent to receive text messages from Wrench Guys LLC at the number provided, including messages sent by auto dialer. Consent is not a condition of purchase. Msg &amp; data rates may apply. Msg frequency varies. Reply STOP to unsubscribe or HELP for help. See our <a href="/privacy/">Privacy Policy</a>.</p>
   </div>
 </section>
 
@@ -1231,11 +1236,12 @@
         <li><a href="#schedule">Schedule Online</a></li>
         <li><a href="tel:6179918398" onclick="trackPhoneClick()">617-991-8398</a></li>
         <li><a href="mailto:joe@wrenchguys.com">joe@wrenchguys.com</a></li>
+        <li><a href="/privacy/">Privacy Policy</a></li>
       </ul>
     </div>
   </div>
   <div class="footer-bottom">
-    <span>&copy; 2025 Wrench Guys LLC &middot; Greater Boston, MA &middot; All rights reserved.</span>
+    <span>&copy; 2026 Wrench Guys LLC &middot; Greater Boston, MA &middot; All rights reserved. &middot; <a href="/privacy/" class="footer-privacy">Privacy Policy</a></span>
     <div class="footer-lic">
       <span>&#10004;</span> MA Refrigeration Tech License RT-173625 &nbsp;&middot;&nbsp; EPA 608 Certified &nbsp;&middot;&nbsp; Fully Insured
     </div>
